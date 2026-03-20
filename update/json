@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://example.com/app.apk",
-  "releaseNotes": "Initial"
+  "versionCode": 9999,
+  "versionName": "9999-test",
+  "apkUrl": "https://github.com/safetygpt/camit-android-phonecamv1/releases/download/v1.0/app-debug.apk",
+  "releaseNotes": "Test update (should show UPDATE NOW)"
 }
